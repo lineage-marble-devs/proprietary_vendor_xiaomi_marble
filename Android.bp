@@ -10017,64 +10017,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libFace3DTA",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libFace3DTA.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libQSEEComAPI",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libFace3D_hlos",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libFace3D_hlos.so",
-            ],
-            shared_libs: [
-                "libFace3DTA",
-                "libQ6MSFR_manager_stub",
-                "libscveCommon_stub",
-                "liblog",
-                "libcdsprpc",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libFileMux_proprietary",
     owner: "xiaomi",
     strip: {
@@ -10236,31 +10178,6 @@ cc_prebuilt_library_shared {
                 "libGLESv2",
                 "libEGL",
                 "liblog",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libQ6MSFR_manager_stub",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libQ6MSFR_manager_stub.so",
-            ],
-            shared_libs: [
-                "libcdsprpc",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
             ],
         },
     },
@@ -10734,31 +10651,6 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libanc_dc_base",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libanc_dc_base.so",
-            ],
-            shared_libs: [
-                "libz",
-                "libdl",
-                "libm",
-                "liblog",
-                "libc",
             ],
         },
     },
@@ -13163,44 +13055,6 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libQSEEComAPI",
                 "liblog",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libface3d_dev",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libface3d_dev.so",
-            ],
-            shared_libs: [
-                "libutils",
-                "libbinder",
-                "liblog",
-                "libcutils",
-                "libui",
-                "libbase",
-                "libdmabufheap",
-                "libFace3D_hlos",
-                "libFace3DTA",
-                "libQ6MSFR_manager_stub",
-                "libcamera2ndk_vendor",
-                "libmediandk",
-                "libnativewindow",
-                "libgui_vendor",
-                "libc++",
                 "libc",
                 "libm",
                 "libdl",
