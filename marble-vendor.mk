@@ -1165,6 +1165,7 @@ PRODUCT_PACKAGES += \
     libmiphone_capture_bokeh \
     libmiphone_preview_bokeh \
     libmis_plugin_morpho \
+    libmis_plugin_vidhance \
     libmisight \
     libmlipay \
     libmlipay@1.1 \

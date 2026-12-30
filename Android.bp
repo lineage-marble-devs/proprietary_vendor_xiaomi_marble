@@ -15330,6 +15330,38 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libmis_plugin_vidhance",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmis_plugin_vidhance.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcamera_metadata",
+                "libchilog",
+                "libcamlog",
+                "libcutils",
+                "libvidhance",
+                "libutils",
+                "libui",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libmisight",
     owner: "xiaomi",
     strip: {
