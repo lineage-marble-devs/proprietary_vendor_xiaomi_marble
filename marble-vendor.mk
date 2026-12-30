@@ -1135,7 +1135,6 @@ PRODUCT_PACKAGES += \
     libmcs \
     libmctfengine_stub \
     libmdmdetect \
-    libmdmimgload \
     libmdsprpc \
     libmemutils \
     libmfGhostDetection \
@@ -1422,7 +1421,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.diaghal@1.0_vendor \
     vendor.qti.esepowermanager@1.0 \
     vendor.qti.esepowermanager@1.1 \
-    vendor.qti.gnss-V3-ndk \
     vendor.qti.gnss-V5-ndk \
     vendor.qti.gnss-service \
     vendor.qti.hardware.alarm@1.0 \
@@ -1711,7 +1709,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.vpp@2.0-service.xml \
     vendor.xiaomi.hardware.quickcamera@1.0-service.xml \
     ATFWD-daemon \
-    SoterProvisioningTool \
     adpl \
     adsprpcd \
     batterysecret \
@@ -1747,11 +1744,8 @@ PRODUCT_PACKAGES += \
     init.qcom.sensors \
     init.qti.qcv \
     irsc_util \
-    ks \
     loc_launcher \
     lowi-server \
-    mdm_helper \
-    mdm_helper_proxy \
     mlid \
     mlipayd@1.1 \
     msm_irqbalance \
@@ -1769,7 +1763,6 @@ PRODUCT_PACKAGES += \
     qmipriod \
     qms \
     qrtr-ns \
-    qseecom_sample_client \
     qseecomd \
     qti \
     qtigetprop \
@@ -1786,7 +1779,6 @@ PRODUCT_PACKAGES += \
     tftp_server \
     time_daemon \
     vendor.dpmd \
-    vendor.qti.hardware.soter@1.0-provision \
     vendor.qti.qspmhal@1.0-service \
     vmmgr \
     vppservice \
