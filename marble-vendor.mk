@@ -1364,8 +1364,6 @@ PRODUCT_PACKAGES += \
     libsn100u_fw \
     libsnapdragoncolor-manager \
     libsnapdragoncolor-qdcm \
-    libsnpe_dsp_domains_v2 \
-    libsnpe_dsp_domains_v3 \
     libsns_device_mode_stub \
     libsns_direct_channel_stub \
     libsns_registry_skel \
@@ -1631,11 +1629,7 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libMIAIHDR_skel_so \
     vendor_lib_rfsa_adsp_libQ6MSFR_manager_skel_so \
     vendor_lib_rfsa_adsp_libQnnHtpAltPrepV69Skel_so \
-    vendor_lib_rfsa_adsp_libSnpeDspV65Skel_so \
-    vendor_lib_rfsa_adsp_libSnpeDspV66Skel_so \
-    vendor_lib_rfsa_adsp_libSnpeHtpV68Skel_so \
     vendor_lib_rfsa_adsp_libSnpeHtpV69Skel_so \
-    vendor_lib_rfsa_adsp_libSnpeHtpV73Skel_so \
     vendor_lib_rfsa_adsp_libVppFrcQnnHtp_so \
     vendor_lib_rfsa_adsp_libVppQnnHtp_so \
     vendor_lib_rfsa_adsp_libapn_dsp_skel_so \
@@ -1648,7 +1642,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libdsp_streamer_binning_so \
     vendor_lib_rfsa_adsp_libdsp_streamer_qvrcam_receiver_so \
     vendor_lib_rfsa_adsp_libevadsp_3_0_so \
-    vendor_lib_rfsa_adsp_libeye_tracking_dsp_sample_skel_so \
     vendor_lib_rfsa_adsp_libfastcvadsp_so \
     vendor_lib_rfsa_adsp_libfastcvdsp_skel_so \
     vendor_lib_rfsa_adsp_libhalide_hexagon_remote_skel_so \
@@ -1660,17 +1653,9 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libmialgo_slow_motion_cdsp_skel_so \
     vendor_lib_rfsa_adsp_libmobilenet_dsp_frc_so \
     vendor_lib_rfsa_adsp_libmobilenet_dsp_frc_networks_so \
-    vendor_lib_rfsa_adsp_libqvr_cam_dsp_driver_skel_so \
-    vendor_lib_rfsa_adsp_libqvr_dsp_driver_skel_so \
     vendor_lib_rfsa_adsp_libscveT2T_skel_so \
-    vendor_lib_rfsa_adsp_libsnpe_dsp_v65_domains_v2_skel_so \
-    vendor_lib_rfsa_adsp_libsnpe_dsp_v66_domains_v2_skel_so \
-    vendor_lib_rfsa_adsp_libsnpe_dsp_v68_domains_v3_skel_so \
-    vendor_lib_rfsa_adsp_libtracker_6dof_skel_8250_so \
-    vendor_lib_rfsa_adsp_libtracker_6dof_skel_8350_so \
     vendor_lib_rfsa_adsp_libvpp_ais_networks_so \
     vendor_lib_rfsa_adsp_libvpp_vqa_networks_so \
-    vendor_lib_rfsa_adsp_libvpt_action_recognition_so \
     vendor_lib_rfsa_adsp_misound_karaoke_res_bin \
     vendor_lib_rfsa_adsp_misound_karaokemix_res_bin \
     vendor_lib_rfsa_adsp_misound_res_headphone_bin \
